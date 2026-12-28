@@ -1,0 +1,27 @@
+{
+  "version": "3.132.39598.0",
+  "course_id": "62PJQPHO6Gw",
+  "title": "Step priority change demo",
+  "thumbnail": "story_content/thumbnail.jpg",
+  "scenes": [
+    {
+      "title": "Video Scene"
+    }
+  ],
+  "slides": [
+    {
+      "id": "5piHZFkdDnb",
+      "title": "Untitled Slide",
+      "scene_index": "1.1"
+    }
+  ],
+  "player": {
+    "name": "unified",
+    "width": 1507,
+    "height": 1045
+  },
+  "stage": {
+    "width": 1487,
+    "height": 927
+  }
+}
