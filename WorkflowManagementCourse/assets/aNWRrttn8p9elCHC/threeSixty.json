@@ -1,0 +1,52 @@
+{
+  "version": "3.132.39598.0",
+  "course_id": "6AstyokX6l9",
+  "title": "Skip an Action",
+  "thumbnail": "story_content/thumbnail.jpg",
+  "scenes": [
+    {
+      "title": "Test Scene"
+    }
+  ],
+  "slides": [
+    {
+      "id": "6F5NQ0DbSBr",
+      "title": "Skip an action",
+      "scene_index": "1.1"
+    },
+    {
+      "id": "5ewhwEyBH5n",
+      "title": "Select Skip",
+      "scene_index": "1.2"
+    },
+    {
+      "id": "68xbb2WgCdP",
+      "title": "Enter skip reason",
+      "scene_index": "1.3"
+    },
+    {
+      "id": "6ZTfWCHCoH1",
+      "title": "Update",
+      "scene_index": "1.4"
+    },
+    {
+      "id": "6qyXFc4CFBv",
+      "title": "Save",
+      "scene_index": "1.5"
+    },
+    {
+      "id": "6UVuqNPDQnH",
+      "title": "Observe changes",
+      "scene_index": "1.6"
+    }
+  ],
+  "player": {
+    "name": "unified",
+    "width": 1264,
+    "height": 732
+  },
+  "stage": {
+    "width": 1004,
+    "height": 614
+  }
+}
